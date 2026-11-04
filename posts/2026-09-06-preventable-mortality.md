@@ -1,5 +1,5 @@
 ---
-title: Preventable Mortality in Iran?
+title: Preventable mortality in Iran?
 date: 06.09.2026
 ---
 
