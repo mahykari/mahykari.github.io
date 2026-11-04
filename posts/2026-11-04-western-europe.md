@@ -10,7 +10,7 @@ long enough that the façades aren't new anymore
 and Schnitzel is just Wednesday's food,
 I have something to say on that.
 
-## (Quasi-)Equal treatment
+## (Quasi-)equal treatment
 
 Although the very cloud of bias that follows me everywhere
 isn't easy to put on paper,
@@ -26,7 +26,7 @@ The bigger surprise is
 that it had the same price as the places that ghosted me,
 and I was the same applicant.
 
-## The Gates of Language
+## The gates of language
 
 Being born in a wealthier country is, of course, a matter of merit.
 Because of course the birth lottery is run entirely on talent.
@@ -60,7 +60,7 @@ and after January 2026, it's become clear
 that it does not represent the Persian people;
 in fact, the people are its primary prey.
 
-## Religion Doesn't Let Go
+## Religion doesn't let go
 
 A study commissioned by the city of Vienna asked
 1,200 young people about their values.
