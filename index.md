@@ -37,9 +37,7 @@ in creative fields.
 Please visit my [Google Scholar page](https://scholar.google.com/citations?user=J6Tlj6QAAAAJ&hl=en).
 You can identify me with my [ORCID iD](https://orcid.org/0009-0005-0820-1696).
 
-<!-- RECENT_POSTS -->
-
-[All posts](posts/index.html)
+I put some of my ideas in written form in my [personal posts](posts/index.html).
 
 ---
 
