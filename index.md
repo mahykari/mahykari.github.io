@@ -9,11 +9,7 @@ header-includes: |
 I am a Ph.D. student at TU Wien,
 supervised by Prof. [Maria Christakis](https://mariachris.github.io/).
 I mastered out of [ISTA](https://ista.ac.at/),
-formerly IST Austria,
-which rebrands every few years
-and is not [ista International GmbH](https://www.ista.com/),
-the energy company;
-the latter at least provides a service.
+formerly IST Austria.
 
 You can find my CV [here](/cv.pdf).
 
